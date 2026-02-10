@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectroTech | Next Gen Store</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">ELECTRO<span class="text-accent">TECH</span></div>
+        <nav class="desktop-nav">
+            <ul>
+                <li><a href="#" class="active">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#ofertas">Ofertas</a></li>
+                <li><a href="#soporte">Soporte</a></li>
+            </ul>
+        </nav>
+        <div class="cart-container" id="cart-btn">
+            <span class="cart-icon">🛒</span>
+            <span class="cart-count" id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="badge">NUEVA COLECCIÓN 2024</span>
+            <h1>TECNOLOGÍA <br> <span class="text-outline">SIN LÍMITES</span></h1>
+            <p>Descubre dispositivos diseñados para el rendimiento extremo. Estilo minimalista, potencia máxima.</p>
+            <div class="hero-buttons">
+                <a href="#productos" class="btn btn-primary">VER CATÁLOGO</a>
+                <a href="#" class="btn btn-outline">MÁS INFO</a>
+            </div>
+        </div>
+        <div class="hero-decoration"></div>
+    </section>
+
+    <section id="productos" class="products-section">
+        <div class="section-header">
+            <h2>DESTACADOS</h2>
+            <div class="line-red"></div>
+        </div>
+        
+        <div class="products-grid" id="products-container"></div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <h3>Electro<span class="text-accent">Tech</span></h3>
+            <p>Innovación y diseño al alcance de tu mano.</p>
+            <div class="socials">
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+                <a href="#">Facebook</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2024 ElectroTech Inc. Todos los derechos reservados.
+        </div>
+    </footer>
+
+    <div id="toast" class="toast">
+        <div class="toast-icon">✅</div>
+        <div class="toast-message">Producto agregado al carrito</div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
